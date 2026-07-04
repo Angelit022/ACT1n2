@@ -1,0 +1,33 @@
+.root{
+
+    -fx-background-color:#f4f4f4;
+    -fx-font-size:15px;
+
+}
+
+.button{
+
+    -fx-background-color:#2E86DE;
+    -fx-text-fill:white;
+    -fx-font-weight:bold;
+    -fx-pref-width:180;
+
+}
+
+.button:hover{
+
+    -fx-background-color:#1B4F72;
+
+}
+
+.text-field{
+
+    -fx-pref-width:250;
+
+}
+
+.label{
+
+    -fx-font-size:14px;
+
+}

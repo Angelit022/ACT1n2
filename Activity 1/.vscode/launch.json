@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "Activity 1_1ba242f"
+        },
+        {
+            "type": "java",
+            "name": "Launch BankApp",
+            "request": "launch",
+            "mainClass": "BankApp",
+            "vmArgs": "--module-path lib --add-modules javafx.controls,javafx.fxml -Dprism.order=sw"
+        }
+    ]
+}

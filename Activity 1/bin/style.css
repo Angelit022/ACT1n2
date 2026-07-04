@@ -1,0 +1,24 @@
+.root {
+    -fx-padding: 20;
+    -fx-background-color: #ecf0f1;
+}
+
+.label {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.button {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+    -fx-font-size: 14px;
+    -fx-pref-width: 180px;
+}
+
+.button:hover {
+    -fx-background-color: #2980b9;
+}
+
+.text-field {
+    -fx-pref-width: 220px;
+}
